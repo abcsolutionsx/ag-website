@@ -1,0 +1,36 @@
+{
+  "version": "0.4",
+  "title": "Amazion Lead Magnet Landing",
+  "type": "section",
+  "content": [
+    {
+      "id": "lead_section",
+      "elType": "section",
+      "settings": { "padding": { "unit": "px", "top": 100, "bottom": 100 } },
+      "elements": [
+        {
+          "id": "lead_column",
+          "elType": "column",
+          "settings": { "width": "100" },
+          "elements": [
+            { "id": "lead_heading", "elType": "widget", "widgetType": "heading", "settings": { "title": "Free Cybersecurity Checklist", "size": "xl", "align": "center" } },
+            { "id": "lead_text", "elType": "widget", "widgetType": "text-editor", "settings": { "editor": "Get the free checklist to identify security gaps in your business." } },
+            {
+              "id": "lead_form",
+              "elType": "widget",
+              "widgetType": "form",
+              "settings": {
+                "form_name": "Checklist Download",
+                "form_fields": [
+                  { "type": "text", "label": "Name", "required": true },
+                  { "type": "email", "label": "Email", "required": true },
+                  { "type": "text", "label": "Company", "required": false }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

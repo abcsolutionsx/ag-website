@@ -1,0 +1,62 @@
+{
+  "version": "0.4",
+  "title": "Amazion Hero Section",
+  "type": "section",
+  "content": [
+    {
+      "id": "hero_section",
+      "elType": "section",
+      "settings": {
+        "background_background": "gradient",
+        "background_gradient_angle": 135,
+        "background_gradient_color": "#020617",
+        "background_gradient_color_b": "#020617",
+        "padding": {
+          "unit": "px",
+          "top": 100,
+          "bottom": 100,
+          "left": 40,
+          "right": 40
+        }
+      },
+      "elements": [
+        {
+          "id": "hero_column",
+          "elType": "column",
+          "settings": { "width": "100" },
+          "elements": [
+            {
+              "id": "hero_heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Securing Your Business. Powering Your Technology.",
+                "size": "xxl",
+                "color": "#ffffff"
+              }
+            },
+            {
+              "id": "hero_text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "Enterprise-grade IT and cybersecurity solutions designed to protect and scale your business.",
+                "text_color": "#cbd5f5"
+              }
+            },
+            {
+              "id": "hero_button",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "Get a Free Consultation",
+                "background_color": "#2563eb",
+                "border_radius": 6
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

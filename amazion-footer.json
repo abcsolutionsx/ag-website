@@ -1,0 +1,29 @@
+{
+  "version": "0.4",
+  "title": "Amazion Footer",
+  "type": "section",
+  "content": [
+    {
+      "id": "footer_section",
+      "elType": "section",
+      "settings": { "padding": { "unit": "px", "top": 40, "bottom": 40 } },
+      "elements": [
+        {
+          "id": "footer_column",
+          "elType": "column",
+          "settings": { "width": "100" },
+          "elements": [
+            {
+              "id": "footer_text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "© 2026 Amazion Group LLC. All rights reserved."
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

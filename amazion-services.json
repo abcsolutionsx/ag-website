@@ -1,0 +1,115 @@
+{
+  "version": "0.4",
+  "title": "Amazion Services Section",
+  "type": "section",
+  "content": [
+    {
+      "id": "services_section",
+      "elType": "section",
+      "settings": {
+        "padding": { "unit": "px", "top": 80, "bottom": 80, "left": 40, "right": 40 }
+      },
+      "elements": [
+        {
+          "id": "services_column",
+          "elType": "column",
+          "settings": { "width": "100" },
+          "elements": [
+            {
+              "id": "services_heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Our Core Services",
+                "size": "xl",
+                "align": "center"
+              }
+            },
+            {
+              "id": "services_inner",
+              "elType": "widget",
+              "widgetType": "inner_section",
+              "settings": {
+                "columns": 3
+              },
+              "elements": [
+                {
+                  "id": "service_card_1",
+                  "elType": "column",
+                  "settings": { "width": "33.33" },
+                  "elements": [
+                    {
+                      "id": "service_1_title",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Cybersecurity",
+                        "size": "md"
+                      }
+                    },
+                    {
+                      "id": "service_1_text",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<ul><li>Threat Detection & Response</li><li>Vulnerability Assessments</li><li>Compliance & Risk</li></ul>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "service_card_2",
+                  "elType": "column",
+                  "settings": { "width": "33.33" },
+                  "elements": [
+                    {
+                      "id": "service_2_title",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Managed IT",
+                        "size": "md"
+                      }
+                    },
+                    {
+                      "id": "service_2_text",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<ul><li>24/7 IT Support</li><li>Infrastructure Management</li><li>Remote Work Solutions</li></ul>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "service_card_3",
+                  "elType": "column",
+                  "settings": { "width": "33.33" },
+                  "elements": [
+                    {
+                      "id": "service_3_title",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": {
+                        "title": "Cloud & Infrastructure",
+                        "size": "md"
+                      }
+                    },
+                    {
+                      "id": "service_3_text",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<ul><li>Cloud Migration</li><li>Backup & Recovery</li><li>Network Architecture</li></ul>"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

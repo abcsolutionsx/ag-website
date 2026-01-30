@@ -1,0 +1,62 @@
+{
+  "version": "0.4",
+  "title": "Amazion Case Study",
+  "type": "section",
+  "content": [
+    {
+      "id": "case_section",
+      "elType": "section",
+      "settings": { "padding": { "unit": "px", "top": 80, "bottom": 80 } },
+      "elements": [
+        {
+          "id": "case_column",
+          "elType": "column",
+          "settings": { "width": "100" },
+          "elements": [
+            {
+              "id": "case_heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": { "title": "Case Study", "size": "xl", "align": "center" }
+            },
+            {
+              "id": "case_inner",
+              "elType": "widget",
+              "widgetType": "inner_section",
+              "settings": { "columns": 3 },
+              "elements": [
+                {
+                  "id": "case_challenge",
+                  "elType": "column",
+                  "settings": { "width": "33.33" },
+                  "elements": [
+                    { "id": "challenge_title", "elType": "widget", "widgetType": "heading", "settings": { "title": "Challenge", "size": "md" } },
+                    { "id": "challenge_text", "elType": "widget", "widgetType": "text-editor", "settings": { "editor": "Client lacked centralized security monitoring and was experiencing frequent phishing attacks." } }
+                  ]
+                },
+                {
+                  "id": "case_solution",
+                  "elType": "column",
+                  "settings": { "width": "33.33" },
+                  "elements": [
+                    { "id": "solution_title", "elType": "widget", "widgetType": "heading", "settings": { "title": "Solution", "size": "md" } },
+                    { "id": "solution_text", "elType": "widget", "widgetType": "text-editor", "settings": { "editor": "Implemented SOC monitoring, endpoint protection, and employee training." } }
+                  ]
+                },
+                {
+                  "id": "case_results",
+                  "elType": "column",
+                  "settings": { "width": "33.33" },
+                  "elements": [
+                    { "id": "results_title", "elType": "widget", "widgetType": "heading", "settings": { "title": "Results", "size": "md" } },
+                    { "id": "results_text", "elType": "widget", "widgetType": "text-editor", "settings": { "editor": "90% reduction in phishing incidents and full compliance readiness." } }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

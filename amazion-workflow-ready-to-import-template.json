@@ -1,0 +1,11 @@
+{
+  "name": "Meeting Booked Workflow",
+  "enabled": true,
+  "trigger": {"property": "hs_meetings_booked", "value": true},
+  "actions": [
+    {"type": "assign_owner", "owner": "Sales Team"},
+    {"type": "create_deal", "pipeline": "Sales Pipeline"},
+    {"type": "send_internal_notification", "channel": "Slack", "message": "New meeting booked: {{contact.name}}"},
+    {"type": "send_email", "template": "Meeting Confirmation"}
+  ]
+}

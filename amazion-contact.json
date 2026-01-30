@@ -1,0 +1,60 @@
+{
+  "version": "0.4",
+  "title": "Amazion Contact Section",
+  "type": "section",
+  "content": [
+    {
+      "id": "contact_section",
+      "elType": "section",
+      "settings": { "padding": { "unit": "px", "top": 80, "bottom": 80 } },
+      "elements": [
+        {
+          "id": "contact_inner",
+          "elType": "widget",
+          "widgetType": "inner_section",
+          "settings": { "columns": 2 },
+          "elements": [
+            {
+              "id": "contact_form_col",
+              "elType": "column",
+              "settings": { "width": "50" },
+              "elements": [
+                { "id": "contact_heading", "elType": "widget", "widgetType": "heading", "settings": { "title": "Contact Us", "size": "lg" } },
+                { "id": "contact_text", "elType": "widget", "widgetType": "text-editor", "settings": { "editor": "Fill out the form and our team will respond within 1 business day." } },
+                {
+                  "id": "contact_form",
+                  "elType": "widget",
+                  "widgetType": "form",
+                  "settings": {
+                    "form_name": "Contact Form",
+                    "form_fields": [
+                      { "type": "text", "label": "Name", "required": true },
+                      { "type": "email", "label": "Email", "required": true },
+                      { "type": "textarea", "label": "Message", "required": true }
+                    ]
+                  }
+                }
+              ]
+            },
+            {
+              "id": "calendly_col",
+              "elType": "column",
+              "settings": { "width": "50" },
+              "elements": [
+                { "id": "calendly_heading", "elType": "widget", "widgetType": "heading", "settings": { "title": "Book a Consultation", "size": "lg" } },
+                {
+                  "id": "calendly_html",
+                  "elType": "widget",
+                  "widgetType": "html",
+                  "settings": {
+                    "html": "<div class='calendly-inline-widget' data-url='https://calendly.com/YOUR_LINK' style='min-width:320px;height:650px;'></div><script src='https://assets.calendly.com/assets/external/widget.js' async></script>"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

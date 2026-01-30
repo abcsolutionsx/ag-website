@@ -1,0 +1,125 @@
+{
+  "version": "0.4",
+  "title": "Amazion Pricing Section",
+  "type": "section",
+  "content": [
+    {
+      "id": "pricing_section",
+      "elType": "section",
+      "settings": {
+        "padding": { "unit": "px", "top": 80, "bottom": 80, "left": 40, "right": 40 }
+      },
+      "elements": [
+        {
+          "id": "pricing_column",
+          "elType": "column",
+          "settings": { "width": "100" },
+          "elements": [
+            {
+              "id": "pricing_heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "Pricing Plans",
+                "size": "xl",
+                "align": "center"
+              }
+            },
+            {
+              "id": "pricing_inner",
+              "elType": "widget",
+              "widgetType": "inner_section",
+              "settings": {
+                "columns": 3
+              },
+              "elements": [
+                {
+                  "id": "pricing_plan_1",
+                  "elType": "column",
+                  "settings": { "width": "33.33" },
+                  "elements": [
+                    {
+                      "id": "plan_1_title",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": { "title": "Starter", "size": "md" }
+                    },
+                    {
+                      "id": "plan_1_price",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": { "editor": "<h3>$99/user/mo</h3>" }
+                    },
+                    {
+                      "id": "plan_1_features",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<ul><li>Monitoring</li><li>Helpdesk Support</li><li>Patch Management</li></ul>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "pricing_plan_2",
+                  "elType": "column",
+                  "settings": { "width": "33.33" },
+                  "elements": [
+                    {
+                      "id": "plan_2_title",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": { "title": "Business", "size": "md" }
+                    },
+                    {
+                      "id": "plan_2_price",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": { "editor": "<h3>$199/user/mo</h3>" }
+                    },
+                    {
+                      "id": "plan_2_features",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<ul><li>Advanced Security</li><li>Cloud Management</li><li>Backup & Recovery</li></ul>"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "pricing_plan_3",
+                  "elType": "column",
+                  "settings": { "width": "33.33" },
+                  "elements": [
+                    {
+                      "id": "plan_3_title",
+                      "elType": "widget",
+                      "widgetType": "heading",
+                      "settings": { "title": "Enterprise", "size": "md" }
+                    },
+                    {
+                      "id": "plan_3_price",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": { "editor": "<h3>Custom</h3>" }
+                    },
+                    {
+                      "id": "plan_3_features",
+                      "elType": "widget",
+                      "widgetType": "text-editor",
+                      "settings": {
+                        "editor": "<ul><li>SOC Monitoring</li><li>Compliance Support</li><li>Custom SLAs</li></ul>"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
++

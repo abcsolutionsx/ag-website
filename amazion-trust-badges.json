@@ -1,0 +1,33 @@
+{
+  "version": "0.4",
+  "title": "Amazion Trust Badges",
+  "type": "section",
+  "content": [
+    {
+      "id": "trust_section",
+      "elType": "section",
+      "settings": { "padding": { "unit": "px", "top": 60, "bottom": 60 } },
+      "elements": [
+        {
+          "id": "trust_column",
+          "elType": "column",
+          "settings": { "width": "100" },
+          "elements": [
+            { "id": "trust_heading", "elType": "widget", "widgetType": "heading", "settings": { "title": "Security Trust Badges", "size": "md", "align": "center" } },
+            {
+              "id": "trust_gallery",
+              "elType": "widget",
+              "widgetType": "image",
+              "settings": {
+                "image": {
+                  "url": "https://via.placeholder.com/120x60.png?text=ISO+27001"
+                },
+                "align": "center"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

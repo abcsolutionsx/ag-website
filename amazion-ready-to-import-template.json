@@ -1,0 +1,18 @@
+{
+  "name": "Checklist Download Workflow",
+  "enabled": true,
+  "trigger": {
+    "type": "form_submission",
+    "formName": "Checklist Download"
+  },
+  "actions": [
+    {"type": "send_email", "template": "Checklist Delivery"},
+    {"type": "delay", "days": 2},
+    {"type": "send_email", "template": "Checklist Follow-Up 1"},
+    {"type": "delay", "days": 2},
+    {"type": "send_email", "template": "Checklist Follow-Up 2"},
+    {"type": "if", "condition": {"property": "hs_meetings_booked", "equals": true},
+     "then": [{"type": "end"}],
+     "else": [{"type": "delay", "days": 3}, {"type": "send_email", "template": "Final Nudge"}]}
+  ]
+}
